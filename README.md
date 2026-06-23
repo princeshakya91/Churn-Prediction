@@ -120,4 +120,4 @@ curl -X POST "http://localhost:8000/predict" \
 
 ## Author
 **Prince** | B.Tech CSE, Rajkiya Engineering College Kannauj  
-[LinkedIn](https://linkedin.com/in/YOUR_PROFILE) · [GitHub](https://github.com/YOUR_USERNAME)
+[LinkedIn](https://linkedin.com/in/princeshakya91) · [GitHub](https://github.com/princeshakya91)
