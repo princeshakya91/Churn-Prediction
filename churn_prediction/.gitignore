@@ -1,0 +1,26 @@
+# Data — never commit raw data to Git
+data/raw/
+data/processed/
+
+# Model artifacts — large binaries
+models/*.pkl
+mlflow_artifacts/
+mlruns/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Reports (generated)
+reports/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
